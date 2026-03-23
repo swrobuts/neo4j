@@ -1,0 +1,65 @@
+[
+  {
+    "stat_id": "RS001",
+    "category": "IT-Sicherheit",
+    "total_gross_revenue": 1538.81,
+    "units_sold": 54,
+    "orders": 26,
+    "avg_order_value": 59.19,
+    "generated_at": "2026-03-23T12:19:17"
+  },
+  {
+    "stat_id": "RS002",
+    "category": "Künstliche Intelligenz",
+    "total_gross_revenue": 2217.39,
+    "units_sold": 70,
+    "orders": 35,
+    "avg_order_value": 63.35,
+    "generated_at": "2026-03-23T12:19:17"
+  },
+  {
+    "stat_id": "RS003",
+    "category": "Datenbanken",
+    "total_gross_revenue": 1976.02,
+    "units_sold": 62,
+    "orders": 29,
+    "avg_order_value": 68.14,
+    "generated_at": "2026-03-23T12:19:17"
+  },
+  {
+    "stat_id": "RS004",
+    "category": "Informatik",
+    "total_gross_revenue": 1464.83,
+    "units_sold": 51,
+    "orders": 24,
+    "avg_order_value": 61.03,
+    "generated_at": "2026-03-23T12:19:17"
+  },
+  {
+    "stat_id": "RS005",
+    "category": "Programmierung",
+    "total_gross_revenue": 2334.86,
+    "units_sold": 67,
+    "orders": 30,
+    "avg_order_value": 77.83,
+    "generated_at": "2026-03-23T12:19:17"
+  },
+  {
+    "stat_id": "RS006",
+    "category": "Data Science",
+    "total_gross_revenue": 1946.86,
+    "units_sold": 51,
+    "orders": 26,
+    "avg_order_value": 74.88,
+    "generated_at": "2026-03-23T12:19:17"
+  },
+  {
+    "stat_id": "RS007",
+    "category": "Webentwicklung",
+    "total_gross_revenue": 818.36,
+    "units_sold": 30,
+    "orders": 17,
+    "avg_order_value": 48.14,
+    "generated_at": "2026-03-23T12:19:17"
+  }
+]

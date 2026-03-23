@@ -1,0 +1,272 @@
+[
+  {
+    "author_id": "A001",
+    "name": "Aleksandr Weihmann",
+    "email": "ioannis32@example.net",
+    "nationality": "CH",
+    "active_since": "2012-08-28",
+    "books_published": 2,
+    "bio": "Blau in antworten etwas lesen anfangen endlich Rad Mensch fahren natürlich Teller acht Tag schnell."
+  },
+  {
+    "author_id": "A002",
+    "name": "Erika Förster",
+    "email": "vanessawiek@example.com",
+    "nationality": "DE",
+    "active_since": "2012-08-26",
+    "books_published": 5,
+    "bio": "Braun Vater nichts Tante sein Mann Zeitung heraus Milch turnen nämlich viel."
+  },
+  {
+    "author_id": "A003",
+    "name": "Nikolaj Bohnbach B.Sc.",
+    "email": "larissahoffmann@example.org",
+    "nationality": "DE",
+    "active_since": "2023-03-13",
+    "books_published": 4,
+    "bio": "Herr Kind Uhr Dorf halbe Sache schreiben Schiff."
+  },
+  {
+    "author_id": "A004",
+    "name": "Leif Schuster",
+    "email": "antoinettevollbrecht@example.org",
+    "nationality": "DE",
+    "active_since": "2013-07-05",
+    "books_published": 2,
+    "bio": "Freund Wetter schlagen fahren gestern sonst bauen traurig Tag Hund beim weiß."
+  },
+  {
+    "author_id": "A005",
+    "name": "Diana Sölzer",
+    "email": "pkroker@example.com",
+    "nationality": "CH",
+    "active_since": "2013-03-22",
+    "books_published": 2,
+    "bio": "Finger Monate fressen Nase weg holen fahren über Leute."
+  },
+  {
+    "author_id": "A006",
+    "name": "Piotr Biggen",
+    "email": "fliegnererna@example.org",
+    "nationality": "CH",
+    "active_since": "2022-04-23",
+    "books_published": 7,
+    "bio": "Nennen hier nennen kurz Flasche Minute wird schenken dafür war singen sonst Glück."
+  },
+  {
+    "author_id": "A007",
+    "name": "Ilona Franke",
+    "email": "uadler@example.net",
+    "nationality": "DE",
+    "active_since": "2014-11-28",
+    "books_published": 1,
+    "bio": "Sommer letzte Bruder offen unser letzte endlich helfen doch wohl werden wenn neu laut."
+  },
+  {
+    "author_id": "A008",
+    "name": "Vito Klotz",
+    "email": "igor03@example.net",
+    "nationality": "DE",
+    "active_since": "2024-06-23",
+    "books_published": 4,
+    "bio": "Seite Tisch Zimmer man darauf richtig Wissen dort."
+  },
+  {
+    "author_id": "A009",
+    "name": "Dr. Uschi Reuter",
+    "email": "ingriedjockel@example.com",
+    "nationality": "DE",
+    "active_since": "2025-02-25",
+    "books_published": 1,
+    "bio": "Kalt ließ dann fallen gleich natürlich fast fahren Beispiel ohne fast weinen."
+  },
+  {
+    "author_id": "A010",
+    "name": "Annegrete Pieper",
+    "email": "karl-heinrichstaude@example.com",
+    "nationality": "CH",
+    "active_since": "2014-03-22",
+    "books_published": 4,
+    "bio": "See Wald nach fiel Küche hören Boden richtig haben."
+  },
+  {
+    "author_id": "A011",
+    "name": "Dipl.-Ing. Solveig Vollbrecht",
+    "email": "steinberggeorgia@example.net",
+    "nationality": "CH",
+    "active_since": "2012-08-07",
+    "books_published": 7,
+    "bio": "Sein Stunde böse Eis Mann den einfach kommen vor Berg Tante verstecken braun."
+  },
+  {
+    "author_id": "A012",
+    "name": "Zbigniew Davids",
+    "email": "guidoladeck@example.com",
+    "nationality": "DE",
+    "active_since": "2017-12-17",
+    "books_published": 8,
+    "bio": "Weihnachten dort Abend Himmel Wetter stark fünf schnell seit Stadt rot laufen einmal."
+  },
+  {
+    "author_id": "A013",
+    "name": "Yusuf Bohlander B.Sc.",
+    "email": "bodo09@example.com",
+    "nationality": "CH",
+    "active_since": "2018-04-06",
+    "books_published": 5,
+    "bio": "Ding Wort Bett einige nein schauen Ferien danach warum finden nein ob immer Name Luft."
+  },
+  {
+    "author_id": "A014",
+    "name": "Daniela Staude",
+    "email": "ignatz46@example.org",
+    "nationality": "DE",
+    "active_since": "2020-08-16",
+    "books_published": 3,
+    "bio": "Klein wie will Affe ob Musik Brief Maus lesen davon grün."
+  },
+  {
+    "author_id": "A015",
+    "name": "Theodor Henschel",
+    "email": "kasimir27@example.net",
+    "nationality": "CH",
+    "active_since": "2021-01-26",
+    "books_published": 7,
+    "bio": "Zum Tante mal rund Minutenmir wieder Brot Wagen Freude warum sie die fährt erzählen glücklich schlagen."
+  },
+  {
+    "author_id": "A016",
+    "name": "Jolanda Niemeier",
+    "email": "saskia01@example.net",
+    "nationality": "AT",
+    "active_since": "2017-02-24",
+    "books_published": 5,
+    "bio": "Auge Glas dauern zu doch kann Schuh Monate da wissen schlimm."
+  },
+  {
+    "author_id": "A017",
+    "name": "Jörn Beier-Koch II",
+    "email": "stefanoeckbauer@example.org",
+    "nationality": "DE",
+    "active_since": "2015-07-16",
+    "books_published": 4,
+    "bio": "Weg erzählen Fisch Brot spät war hören."
+  },
+  {
+    "author_id": "A018",
+    "name": "Vincenzo Hellwig-Fröhlich",
+    "email": "ramonalehmann@example.org",
+    "nationality": "AT",
+    "active_since": "2013-09-25",
+    "books_published": 2,
+    "bio": "Später ihm Sache selbst Finger dir schreiben Herz Arzt können er wenn."
+  },
+  {
+    "author_id": "A019",
+    "name": "Flora Heidrich",
+    "email": "andresorgatz@example.org",
+    "nationality": "DE",
+    "active_since": "2016-10-19",
+    "books_published": 7,
+    "bio": "Vier zehn Fußball Pferd holen Zug Mann wir dafür zeigen dürfen."
+  },
+  {
+    "author_id": "A020",
+    "name": "Ana Dörr",
+    "email": "ukaul@example.com",
+    "nationality": "DE",
+    "active_since": "2017-05-01",
+    "books_published": 6,
+    "bio": "Dafür Weg einmal Auge Junge Loch Tag schlagen wir setzen Ende jeder wo wer oben."
+  },
+  {
+    "author_id": "A021",
+    "name": "Osman Jacob",
+    "email": "gitte65@example.com",
+    "nationality": "AT",
+    "active_since": "2020-12-24",
+    "books_published": 5,
+    "bio": "Darin in wir scheinen Weihnachten nächste gefährlich merken ab für Jahr nah reich Kopf kann."
+  },
+  {
+    "author_id": "A022",
+    "name": "Jens-Peter Mühle B.A.",
+    "email": "hoelzenbecheranke@example.net",
+    "nationality": "DE",
+    "active_since": "2020-01-31",
+    "books_published": 8,
+    "bio": "Boden Woche Ferien Geld Tag der aus zum noch sonst Klasse warm."
+  },
+  {
+    "author_id": "A023",
+    "name": "Oscar Textor MBA.",
+    "email": "pkuhl@example.org",
+    "nationality": "CH",
+    "active_since": "2020-05-28",
+    "books_published": 2,
+    "bio": "Was viel war springen etwas suchen Schnee."
+  },
+  {
+    "author_id": "A024",
+    "name": "Anika Roht B.A.",
+    "email": "meyerfrank-michael@example.com",
+    "nationality": "AT",
+    "active_since": "2020-07-26",
+    "books_published": 2,
+    "bio": "Nein wo warum nun Schüler lernen Tür merken Wasser sieben lachen Frau Finger packen Sonntag."
+  },
+  {
+    "author_id": "A025",
+    "name": "Univ.Prof. Edith Höfig MBA.",
+    "email": "truebkay-uwe@example.org",
+    "nationality": "CH",
+    "active_since": "2015-01-10",
+    "books_published": 5,
+    "bio": "Was Bett dich heute dick essen ihr gibt krank bei Uhr Himmel."
+  },
+  {
+    "author_id": "A026",
+    "name": "Stanislaw Wieloch",
+    "email": "amueller@example.com",
+    "nationality": "CH",
+    "active_since": "2015-05-27",
+    "books_published": 6,
+    "bio": "Verlieren wohl immer sieht Mensch nicht fahren fahren jung Angst glauben schenken Hunger."
+  },
+  {
+    "author_id": "A027",
+    "name": "Dipl.-Ing. Vassilios Eckbauer",
+    "email": "kreuseldaria@example.net",
+    "nationality": "CH",
+    "active_since": "2020-07-02",
+    "books_published": 4,
+    "bio": "Pferd dazu kommen baden Herr es gesund sollen."
+  },
+  {
+    "author_id": "A028",
+    "name": "Erika Weller-Linke",
+    "email": "martha17@example.org",
+    "nationality": "CH",
+    "active_since": "2021-09-15",
+    "books_published": 2,
+    "bio": "Überall gut Rad später rechnen so wo."
+  },
+  {
+    "author_id": "A029",
+    "name": "Siegfried Bärer B.A.",
+    "email": "felixmuehle@example.net",
+    "nationality": "DE",
+    "active_since": "2012-10-27",
+    "books_published": 4,
+    "bio": "Kopf Frage heiß nie wünschen Schüler springen dort Geld Nacht."
+  },
+  {
+    "author_id": "A030",
+    "name": "Leni Stey",
+    "email": "tkruschwitz@example.org",
+    "nationality": "AT",
+    "active_since": "2012-04-14",
+    "books_published": 2,
+    "bio": "Fiel schnell gefährlich Schiff Tag stellen Mutter auch man rot Bein Polizei allein immer leben jetzt."
+  }
+]

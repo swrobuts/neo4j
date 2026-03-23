@@ -1,0 +1,2048 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Frau Frieda Weinhage",
+    "account": "ztrapp@example.com",
+    "address": "Agnes-Beier-Platz 21/97, 02621 Grimmen",
+    "type": "Basic",
+    "member_since": "2022-11-30",
+    "total_revenue": 393.61,
+    "cart": [
+      {
+        "product_id": "P021",
+        "quantity": 1,
+        "net_price": 29.82,
+        "gross_price": 31.91,
+        "date_added": "2025-02-17",
+        "timestamp": 1739750400
+      },
+      {
+        "product_id": "P010",
+        "quantity": 2,
+        "net_price": 48.66,
+        "gross_price": 52.06,
+        "date_added": "2024-11-12",
+        "timestamp": 1731369600
+      },
+      {
+        "product_id": "P015",
+        "quantity": 3,
+        "net_price": 94.86,
+        "gross_price": 101.49,
+        "date_added": "2024-08-06",
+        "timestamp": 1722902400
+      },
+      {
+        "product_id": "P011",
+        "quantity": 3,
+        "net_price": 124.98,
+        "gross_price": 133.74,
+        "date_added": "2025-08-13",
+        "timestamp": 1755043200
+      },
+      {
+        "product_id": "P025",
+        "quantity": 1,
+        "net_price": 29.03,
+        "gross_price": 31.06,
+        "date_added": "2025-05-13",
+        "timestamp": 1747094400
+      },
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "net_price": 40.51,
+        "gross_price": 43.35,
+        "date_added": "2024-09-08",
+        "timestamp": 1725753600
+      }
+    ]
+  },
+  {
+    "customer_id": "C002",
+    "name": "Wally Junck-Schomber",
+    "account": "criehl@example.net",
+    "address": "Eva-Stolze-Ring 2161, 24005 Haldensleben",
+    "type": "Basic",
+    "member_since": "2023-01-05",
+    "total_revenue": 239.97,
+    "cart": [
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "net_price": 49.85,
+        "gross_price": 53.34,
+        "date_added": "2025-08-10",
+        "timestamp": 1754784000
+      },
+      {
+        "product_id": "P005",
+        "quantity": 1,
+        "net_price": 46.95,
+        "gross_price": 50.24,
+        "date_added": "2025-07-10",
+        "timestamp": 1752105600
+      },
+      {
+        "product_id": "P030",
+        "quantity": 2,
+        "net_price": 52.12,
+        "gross_price": 55.76,
+        "date_added": "2025-12-04",
+        "timestamp": 1764806400
+      },
+      {
+        "product_id": "P012",
+        "quantity": 2,
+        "net_price": 56.16,
+        "gross_price": 60.1,
+        "date_added": "2025-12-05",
+        "timestamp": 1764892800
+      },
+      {
+        "product_id": "P029",
+        "quantity": 1,
+        "net_price": 19.19,
+        "gross_price": 20.53,
+        "date_added": "2025-12-10",
+        "timestamp": 1765324800
+      }
+    ]
+  },
+  {
+    "customer_id": "C003",
+    "name": "Herr Leo Kranz",
+    "account": "alenasaeuberlich@example.org",
+    "address": "Schweitzerring 84-50, 17594 Tübingen",
+    "type": "Premium",
+    "member_since": "2022-06-21",
+    "total_revenue": 382.26,
+    "cart": [
+      {
+        "product_id": "P023",
+        "quantity": 3,
+        "net_price": 89.28,
+        "gross_price": 95.52,
+        "date_added": "2025-01-30",
+        "timestamp": 1738195200
+      },
+      {
+        "product_id": "P010",
+        "quantity": 1,
+        "net_price": 24.33,
+        "gross_price": 26.03,
+        "date_added": "2024-09-16",
+        "timestamp": 1726444800
+      },
+      {
+        "product_id": "P020",
+        "quantity": 3,
+        "net_price": 94.59,
+        "gross_price": 101.22,
+        "date_added": "2025-01-17",
+        "timestamp": 1737072000
+      },
+      {
+        "product_id": "P026",
+        "quantity": 3,
+        "net_price": 89.4,
+        "gross_price": 95.67,
+        "date_added": "2025-08-02",
+        "timestamp": 1754092800
+      },
+      {
+        "product_id": "P021",
+        "quantity": 2,
+        "net_price": 59.64,
+        "gross_price": 63.82,
+        "date_added": "2024-07-31",
+        "timestamp": 1722384000
+      }
+    ]
+  },
+  {
+    "customer_id": "C004",
+    "name": "Silke Nette-Döring",
+    "account": "ralf-dieterrudolph@example.com",
+    "address": "Barkholzallee 5-1, 97439 Füssen",
+    "type": "Basic",
+    "member_since": "2024-05-27",
+    "total_revenue": 178.38,
+    "cart": [
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "net_price": 49.85,
+        "gross_price": 53.34,
+        "date_added": "2025-11-29",
+        "timestamp": 1764374400
+      },
+      {
+        "product_id": "P004",
+        "quantity": 3,
+        "net_price": 116.85,
+        "gross_price": 125.04,
+        "date_added": "2024-08-14",
+        "timestamp": 1723593600
+      }
+    ]
+  },
+  {
+    "customer_id": "C005",
+    "name": "Lutz Dietz-Schottin",
+    "account": "jessellioba@example.com",
+    "address": "Wagenknechtplatz 64, 23285 Eckernförde",
+    "type": "Basic",
+    "member_since": "2022-07-04",
+    "total_revenue": 183.46,
+    "cart": [
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "net_price": 72.99,
+        "gross_price": 78.09,
+        "date_added": "2025-06-18",
+        "timestamp": 1750204800
+      },
+      {
+        "product_id": "P020",
+        "quantity": 2,
+        "net_price": 63.06,
+        "gross_price": 67.48,
+        "date_added": "2025-07-30",
+        "timestamp": 1753833600
+      },
+      {
+        "product_id": "P007",
+        "quantity": 1,
+        "net_price": 35.41,
+        "gross_price": 37.89,
+        "date_added": "2025-08-30",
+        "timestamp": 1756512000
+      }
+    ]
+  },
+  {
+    "customer_id": "C006",
+    "name": "Horst-Dieter Bruder",
+    "account": "katharinahecker@example.net",
+    "address": "Conradiallee 1-5, 75496 Bützow",
+    "type": "Premium",
+    "member_since": "2024-08-05",
+    "total_revenue": 243.27,
+    "cart": [
+      {
+        "product_id": "P016",
+        "quantity": 1,
+        "net_price": 33.87,
+        "gross_price": 36.24,
+        "date_added": "2025-11-14",
+        "timestamp": 1763078400
+      },
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "net_price": 49.85,
+        "gross_price": 53.34,
+        "date_added": "2025-03-09",
+        "timestamp": 1741478400
+      },
+      {
+        "product_id": "P029",
+        "quantity": 3,
+        "net_price": 57.57,
+        "gross_price": 61.59,
+        "date_added": "2025-11-01",
+        "timestamp": 1761955200
+      },
+      {
+        "product_id": "P030",
+        "quantity": 2,
+        "net_price": 52.12,
+        "gross_price": 55.76,
+        "date_added": "2025-09-18",
+        "timestamp": 1758153600
+      },
+      {
+        "product_id": "P028",
+        "quantity": 2,
+        "net_price": 33.96,
+        "gross_price": 36.34,
+        "date_added": "2024-11-24",
+        "timestamp": 1732406400
+      }
+    ]
+  },
+  {
+    "customer_id": "C007",
+    "name": "Traudl Schmidt",
+    "account": "friederickebolnbach@example.net",
+    "address": "Seipstraße 12, 47113 Kyritz",
+    "type": "Basic",
+    "member_since": "2023-06-28",
+    "total_revenue": 44.58,
+    "cart": [
+      {
+        "product_id": "P011",
+        "quantity": 1,
+        "net_price": 41.66,
+        "gross_price": 44.58,
+        "date_added": "2025-03-01",
+        "timestamp": 1740787200
+      }
+    ]
+  },
+  {
+    "customer_id": "C008",
+    "name": "Prof. Natalie Vogt",
+    "account": "reinhildeliebelt@example.net",
+    "address": "Schmiedtstraße 1/6, 77351 Prenzlau",
+    "type": "Premium",
+    "member_since": "2025-09-23",
+    "total_revenue": 155.28,
+    "cart": [
+      {
+        "product_id": "P024",
+        "quantity": 3,
+        "net_price": 50.28,
+        "gross_price": 53.79,
+        "date_added": "2025-07-25",
+        "timestamp": 1753401600
+      },
+      {
+        "product_id": "P015",
+        "quantity": 3,
+        "net_price": 94.86,
+        "gross_price": 101.49,
+        "date_added": "2025-09-16",
+        "timestamp": 1757980800
+      }
+    ]
+  },
+  {
+    "customer_id": "C009",
+    "name": "Antoinette Spieß B.A.",
+    "account": "binnerlilly@example.com",
+    "address": "Lilly-Rosemann-Platz 48, 35290 Dinslaken",
+    "type": "Premium",
+    "member_since": "2026-02-27",
+    "total_revenue": 329.73,
+    "cart": [
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "net_price": 23.14,
+        "gross_price": 24.76,
+        "date_added": "2025-07-06",
+        "timestamp": 1751760000
+      },
+      {
+        "product_id": "P004",
+        "quantity": 3,
+        "net_price": 116.85,
+        "gross_price": 125.04,
+        "date_added": "2024-05-05",
+        "timestamp": 1714867200
+      },
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "net_price": 40.51,
+        "gross_price": 43.35,
+        "date_added": "2024-10-09",
+        "timestamp": 1728432000
+      },
+      {
+        "product_id": "P029",
+        "quantity": 2,
+        "net_price": 38.38,
+        "gross_price": 41.06,
+        "date_added": "2026-02-27",
+        "timestamp": 1772150400
+      },
+      {
+        "product_id": "P023",
+        "quantity": 3,
+        "net_price": 89.28,
+        "gross_price": 95.52,
+        "date_added": "2026-02-13",
+        "timestamp": 1770940800
+      }
+    ]
+  },
+  {
+    "customer_id": "C010",
+    "name": "Ahmet Klemt-Zobel",
+    "account": "dajanajunitz@example.org",
+    "address": "Birnbaumplatz 9-2, 77589 Merseburg",
+    "type": "Basic",
+    "member_since": "2023-09-28",
+    "total_revenue": 225.1,
+    "cart": [
+      {
+        "product_id": "P005",
+        "quantity": 1,
+        "net_price": 46.95,
+        "gross_price": 50.24,
+        "date_added": "2025-04-20",
+        "timestamp": 1745107200
+      },
+      {
+        "product_id": "P002",
+        "quantity": 2,
+        "net_price": 54.84,
+        "gross_price": 58.68,
+        "date_added": "2025-10-26",
+        "timestamp": 1761436800
+      },
+      {
+        "product_id": "P010",
+        "quantity": 1,
+        "net_price": 24.33,
+        "gross_price": 26.03,
+        "date_added": "2024-06-10",
+        "timestamp": 1717977600
+      },
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "net_price": 84.24,
+        "gross_price": 90.15,
+        "date_added": "2025-12-15",
+        "timestamp": 1765756800
+      }
+    ]
+  },
+  {
+    "customer_id": "C011",
+    "name": "Ante Naser",
+    "account": "rloos@example.org",
+    "address": "Briemergasse 29/32, 99856 Mettmann",
+    "type": "Basic",
+    "member_since": "2023-10-01",
+    "total_revenue": 310.96,
+    "cart": [
+      {
+        "product_id": "P004",
+        "quantity": 3,
+        "net_price": 116.85,
+        "gross_price": 125.04,
+        "date_added": "2026-02-11",
+        "timestamp": 1770768000
+      },
+      {
+        "product_id": "P012",
+        "quantity": 1,
+        "net_price": 28.08,
+        "gross_price": 30.05,
+        "date_added": "2024-04-22",
+        "timestamp": 1713744000
+      },
+      {
+        "product_id": "P025",
+        "quantity": 1,
+        "net_price": 29.03,
+        "gross_price": 31.06,
+        "date_added": "2025-10-15",
+        "timestamp": 1760486400
+      },
+      {
+        "product_id": "P018",
+        "quantity": 1,
+        "net_price": 35.59,
+        "gross_price": 38.08,
+        "date_added": "2025-12-15",
+        "timestamp": 1765756800
+      },
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "net_price": 17.99,
+        "gross_price": 19.25,
+        "date_added": "2025-04-07",
+        "timestamp": 1743984000
+      },
+      {
+        "product_id": "P020",
+        "quantity": 2,
+        "net_price": 63.06,
+        "gross_price": 67.48,
+        "date_added": "2025-02-19",
+        "timestamp": 1739923200
+      }
+    ]
+  },
+  {
+    "customer_id": "C012",
+    "name": "Slawomir Sölzer",
+    "account": "stefanomentzel@example.org",
+    "address": "Metzstraße 2-6, 54527 Bremen",
+    "type": "Basic",
+    "member_since": "2025-05-18",
+    "total_revenue": 91.62,
+    "cart": [
+      {
+        "product_id": "P024",
+        "quantity": 2,
+        "net_price": 33.52,
+        "gross_price": 35.86,
+        "date_added": "2025-01-30",
+        "timestamp": 1738195200
+      },
+      {
+        "product_id": "P030",
+        "quantity": 2,
+        "net_price": 52.12,
+        "gross_price": 55.76,
+        "date_added": "2025-10-22",
+        "timestamp": 1761091200
+      }
+    ]
+  },
+  {
+    "customer_id": "C013",
+    "name": "Karl-Hans Bonbach-Schaaf",
+    "account": "grete16@example.com",
+    "address": "Wendelin-Hövel-Weg 6/2, 27315 Celle",
+    "type": "Basic",
+    "member_since": "2025-01-12",
+    "total_revenue": 121.58,
+    "cart": [
+      {
+        "product_id": "P006",
+        "quantity": 1,
+        "net_price": 24.26,
+        "gross_price": 25.96,
+        "date_added": "2024-05-29",
+        "timestamp": 1716940800
+      },
+      {
+        "product_id": "P026",
+        "quantity": 2,
+        "net_price": 59.6,
+        "gross_price": 63.78,
+        "date_added": "2024-05-31",
+        "timestamp": 1717113600
+      },
+      {
+        "product_id": "P023",
+        "quantity": 1,
+        "net_price": 29.76,
+        "gross_price": 31.84,
+        "date_added": "2025-09-13",
+        "timestamp": 1757721600
+      }
+    ]
+  },
+  {
+    "customer_id": "C014",
+    "name": "Leif Sontag",
+    "account": "angelo24@example.net",
+    "address": "Killergasse 729, 20183 Lüdenscheid",
+    "type": "Premium",
+    "member_since": "2023-06-28",
+    "total_revenue": 163.88,
+    "cart": [
+      {
+        "product_id": "P007",
+        "quantity": 2,
+        "net_price": 70.82,
+        "gross_price": 75.78,
+        "date_added": "2025-05-15",
+        "timestamp": 1747267200
+      },
+      {
+        "product_id": "P027",
+        "quantity": 2,
+        "net_price": 82.34,
+        "gross_price": 88.1,
+        "date_added": "2025-11-02",
+        "timestamp": 1762041600
+      }
+    ]
+  },
+  {
+    "customer_id": "C015",
+    "name": "Petra Rosenow",
+    "account": "birnbaumgerold@example.org",
+    "address": "Jörgen-Margraf-Allee 8-8, 43815 Calau",
+    "type": "Premium",
+    "member_since": "2022-08-21",
+    "total_revenue": 85.21,
+    "cart": [
+      {
+        "product_id": "P008",
+        "quantity": 3,
+        "net_price": 56.49,
+        "gross_price": 60.45,
+        "date_added": "2024-07-15",
+        "timestamp": 1721001600
+      },
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "net_price": 23.14,
+        "gross_price": 24.76,
+        "date_added": "2024-11-04",
+        "timestamp": 1730678400
+      }
+    ]
+  },
+  {
+    "customer_id": "C016",
+    "name": "Emil Kroker",
+    "account": "albersharald@example.com",
+    "address": "Korinna-Hermighausen-Ring 81/70, 26838 Bernburg",
+    "type": "Premium",
+    "member_since": "2023-03-17",
+    "total_revenue": 273.07,
+    "cart": [
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "net_price": 99.7,
+        "gross_price": 106.68,
+        "date_added": "2025-07-30",
+        "timestamp": 1753833600
+      },
+      {
+        "product_id": "P028",
+        "quantity": 2,
+        "net_price": 33.96,
+        "gross_price": 36.34,
+        "date_added": "2025-03-12",
+        "timestamp": 1741737600
+      },
+      {
+        "product_id": "P003",
+        "quantity": 3,
+        "net_price": 121.53,
+        "gross_price": 130.05,
+        "date_added": "2025-07-22",
+        "timestamp": 1753142400
+      }
+    ]
+  },
+  {
+    "customer_id": "C017",
+    "name": "Meryem Schwital-Lindau",
+    "account": "erdogan60@example.com",
+    "address": "Stumpfring 26, 69681 Heiligenstadt",
+    "type": "Premium",
+    "member_since": "2024-12-12",
+    "total_revenue": 473.91,
+    "cart": [
+      {
+        "product_id": "P027",
+        "quantity": 1,
+        "net_price": 41.17,
+        "gross_price": 44.05,
+        "date_added": "2025-09-15",
+        "timestamp": 1757894400
+      },
+      {
+        "product_id": "P018",
+        "quantity": 3,
+        "net_price": 106.77,
+        "gross_price": 114.24,
+        "date_added": "2025-02-03",
+        "timestamp": 1738540800
+      },
+      {
+        "product_id": "P011",
+        "quantity": 2,
+        "net_price": 83.32,
+        "gross_price": 89.16,
+        "date_added": "2025-02-21",
+        "timestamp": 1740096000
+      },
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "net_price": 23.14,
+        "gross_price": 24.76,
+        "date_added": "2024-05-17",
+        "timestamp": 1715904000
+      },
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "net_price": 38.95,
+        "gross_price": 41.68,
+        "date_added": "2024-11-05",
+        "timestamp": 1730764800
+      },
+      {
+        "product_id": "P009",
+        "quantity": 3,
+        "net_price": 149.55,
+        "gross_price": 160.02,
+        "date_added": "2025-01-29",
+        "timestamp": 1738108800
+      }
+    ]
+  },
+  {
+    "customer_id": "C018",
+    "name": "Josip Pergande",
+    "account": "selmawulf@example.com",
+    "address": "Hubertus-Dobes-Platz 4/3, 12779 Tecklenburg",
+    "type": "Premium",
+    "member_since": "2025-11-03",
+    "total_revenue": 265.27,
+    "cart": [
+      {
+        "product_id": "P024",
+        "quantity": 2,
+        "net_price": 33.52,
+        "gross_price": 35.86,
+        "date_added": "2024-08-30",
+        "timestamp": 1724976000
+      },
+      {
+        "product_id": "P026",
+        "quantity": 3,
+        "net_price": 89.4,
+        "gross_price": 95.67,
+        "date_added": "2025-10-12",
+        "timestamp": 1760227200
+      },
+      {
+        "product_id": "P011",
+        "quantity": 3,
+        "net_price": 124.98,
+        "gross_price": 133.74,
+        "date_added": "2024-05-16",
+        "timestamp": 1715817600
+      }
+    ]
+  },
+  {
+    "customer_id": "C019",
+    "name": "Carla Mans",
+    "account": "moechlichenthoralf@example.net",
+    "address": "Schäfergasse 58/81, 00541 Schwabmünchen",
+    "type": "Basic",
+    "member_since": "2024-03-10",
+    "total_revenue": 234.88,
+    "cart": [
+      {
+        "product_id": "P029",
+        "quantity": 1,
+        "net_price": 19.19,
+        "gross_price": 20.53,
+        "date_added": "2025-05-08",
+        "timestamp": 1746662400
+      },
+      {
+        "product_id": "P019",
+        "quantity": 3,
+        "net_price": 79.65,
+        "gross_price": 85.23,
+        "date_added": "2025-06-29",
+        "timestamp": 1751155200
+      },
+      {
+        "product_id": "P007",
+        "quantity": 2,
+        "net_price": 70.82,
+        "gross_price": 75.78,
+        "date_added": "2025-06-21",
+        "timestamp": 1750464000
+      },
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "net_price": 49.85,
+        "gross_price": 53.34,
+        "date_added": "2025-12-13",
+        "timestamp": 1765584000
+      }
+    ]
+  },
+  {
+    "customer_id": "C020",
+    "name": "Helmuth Rudolph",
+    "account": "marioschleich@example.com",
+    "address": "Tomislav-Dobes-Ring 38, 37788 Kassel",
+    "type": "Basic",
+    "member_since": "2023-01-31",
+    "total_revenue": 230.79,
+    "cart": [
+      {
+        "product_id": "P014",
+        "quantity": 2,
+        "net_price": 35.98,
+        "gross_price": 38.5,
+        "date_added": "2024-12-28",
+        "timestamp": 1735344000
+      },
+      {
+        "product_id": "P003",
+        "quantity": 3,
+        "net_price": 121.53,
+        "gross_price": 130.05,
+        "date_added": "2025-05-20",
+        "timestamp": 1747699200
+      },
+      {
+        "product_id": "P022",
+        "quantity": 2,
+        "net_price": 58.16,
+        "gross_price": 62.24,
+        "date_added": "2026-02-17",
+        "timestamp": 1771286400
+      }
+    ]
+  },
+  {
+    "customer_id": "C021",
+    "name": "Grzegorz Dehmel",
+    "account": "qhoelzenbecher@example.net",
+    "address": "Buttestr. 754, 91486 Dachau",
+    "type": "Basic",
+    "member_since": "2024-07-27",
+    "total_revenue": 367.78,
+    "cart": [
+      {
+        "product_id": "P029",
+        "quantity": 2,
+        "net_price": 38.38,
+        "gross_price": 41.06,
+        "date_added": "2024-10-14",
+        "timestamp": 1728864000
+      },
+      {
+        "product_id": "P010",
+        "quantity": 2,
+        "net_price": 48.66,
+        "gross_price": 52.06,
+        "date_added": "2025-01-14",
+        "timestamp": 1736812800
+      },
+      {
+        "product_id": "P017",
+        "quantity": 3,
+        "net_price": 99.33,
+        "gross_price": 106.29,
+        "date_added": "2024-11-24",
+        "timestamp": 1732406400
+      },
+      {
+        "product_id": "P030",
+        "quantity": 2,
+        "net_price": 52.12,
+        "gross_price": 55.76,
+        "date_added": "2025-06-02",
+        "timestamp": 1748822400
+      },
+      {
+        "product_id": "P022",
+        "quantity": 3,
+        "net_price": 87.24,
+        "gross_price": 93.36,
+        "date_added": "2025-10-19",
+        "timestamp": 1760832000
+      },
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "net_price": 17.99,
+        "gross_price": 19.25,
+        "date_added": "2025-07-08",
+        "timestamp": 1751932800
+      }
+    ]
+  },
+  {
+    "customer_id": "C022",
+    "name": "Prof. Greta Bähr",
+    "account": "linus23@example.com",
+    "address": "Henning-Etzler-Platz 24, 59296 Eberswalde",
+    "type": "Basic",
+    "member_since": "2022-02-15",
+    "total_revenue": 186.66,
+    "cart": [
+      {
+        "product_id": "P022",
+        "quantity": 1,
+        "net_price": 29.08,
+        "gross_price": 31.12,
+        "date_added": "2025-11-17",
+        "timestamp": 1763337600
+      },
+      {
+        "product_id": "P013",
+        "quantity": 3,
+        "net_price": 56.73,
+        "gross_price": 60.69,
+        "date_added": "2025-09-13",
+        "timestamp": 1757721600
+      },
+      {
+        "product_id": "P024",
+        "quantity": 3,
+        "net_price": 50.28,
+        "gross_price": 53.79,
+        "date_added": "2025-08-05",
+        "timestamp": 1754352000
+      },
+      {
+        "product_id": "P029",
+        "quantity": 2,
+        "net_price": 38.38,
+        "gross_price": 41.06,
+        "date_added": "2025-04-10",
+        "timestamp": 1744243200
+      }
+    ]
+  },
+  {
+    "customer_id": "C023",
+    "name": "Marija Tschentscher",
+    "account": "weramartin@example.net",
+    "address": "Heintzestr. 6473, 74688 Ebersberg",
+    "type": "Premium",
+    "member_since": "2025-04-21",
+    "total_revenue": 398.8,
+    "cart": [
+      {
+        "product_id": "P027",
+        "quantity": 3,
+        "net_price": 123.51,
+        "gross_price": 132.15,
+        "date_added": "2025-08-10",
+        "timestamp": 1754784000
+      },
+      {
+        "product_id": "P001",
+        "quantity": 3,
+        "net_price": 69.42,
+        "gross_price": 74.28,
+        "date_added": "2025-06-21",
+        "timestamp": 1750464000
+      },
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "net_price": 72.99,
+        "gross_price": 78.09,
+        "date_added": "2026-01-10",
+        "timestamp": 1768003200
+      },
+      {
+        "product_id": "P007",
+        "quantity": 2,
+        "net_price": 70.82,
+        "gross_price": 75.78,
+        "date_added": "2025-08-31",
+        "timestamp": 1756598400
+      },
+      {
+        "product_id": "P014",
+        "quantity": 2,
+        "net_price": 35.98,
+        "gross_price": 38.5,
+        "date_added": "2024-04-22",
+        "timestamp": 1713744000
+      }
+    ]
+  },
+  {
+    "customer_id": "C024",
+    "name": "Kreszentia Dobes",
+    "account": "hoelzenbecherdenis@example.org",
+    "address": "Peukertplatz 2-4, 50606 Gera",
+    "type": "Premium",
+    "member_since": "2023-02-25",
+    "total_revenue": 273.78,
+    "cart": [
+      {
+        "product_id": "P022",
+        "quantity": 3,
+        "net_price": 87.24,
+        "gross_price": 93.36,
+        "date_added": "2025-10-28",
+        "timestamp": 1761609600
+      },
+      {
+        "product_id": "P007",
+        "quantity": 1,
+        "net_price": 35.41,
+        "gross_price": 37.89,
+        "date_added": "2024-07-01",
+        "timestamp": 1719792000
+      },
+      {
+        "product_id": "P017",
+        "quantity": 3,
+        "net_price": 99.33,
+        "gross_price": 106.29,
+        "date_added": "2024-09-20",
+        "timestamp": 1726790400
+      },
+      {
+        "product_id": "P016",
+        "quantity": 1,
+        "net_price": 33.87,
+        "gross_price": 36.24,
+        "date_added": "2025-07-03",
+        "timestamp": 1751500800
+      }
+    ]
+  },
+  {
+    "customer_id": "C025",
+    "name": "Regine Fiebig",
+    "account": "arnimhoerle@example.com",
+    "address": "Meisterstr. 1, 43289 Calau",
+    "type": "Premium",
+    "member_since": "2025-02-06",
+    "total_revenue": 282.26,
+    "cart": [
+      {
+        "product_id": "P022",
+        "quantity": 1,
+        "net_price": 29.08,
+        "gross_price": 31.12,
+        "date_added": "2024-05-20",
+        "timestamp": 1716163200
+      },
+      {
+        "product_id": "P021",
+        "quantity": 3,
+        "net_price": 89.46,
+        "gross_price": 95.73,
+        "date_added": "2024-09-02",
+        "timestamp": 1725235200
+      },
+      {
+        "product_id": "P020",
+        "quantity": 2,
+        "net_price": 63.06,
+        "gross_price": 67.48,
+        "date_added": "2024-11-09",
+        "timestamp": 1731110400
+      },
+      {
+        "product_id": "P011",
+        "quantity": 1,
+        "net_price": 41.66,
+        "gross_price": 44.58,
+        "date_added": "2024-06-02",
+        "timestamp": 1717286400
+      },
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "net_price": 40.51,
+        "gross_price": 43.35,
+        "date_added": "2025-08-26",
+        "timestamp": 1756166400
+      }
+    ]
+  },
+  {
+    "customer_id": "C026",
+    "name": "Andre Henck",
+    "account": "yschwital@example.net",
+    "address": "Emmerich-Ortmann-Weg 8, 24609 Gießen",
+    "type": "Basic",
+    "member_since": "2024-01-28",
+    "total_revenue": 29.34,
+    "cart": [
+      {
+        "product_id": "P002",
+        "quantity": 1,
+        "net_price": 27.42,
+        "gross_price": 29.34,
+        "date_added": "2024-09-11",
+        "timestamp": 1726012800
+      }
+    ]
+  },
+  {
+    "customer_id": "C027",
+    "name": "Hans-Martin Möchlichen",
+    "account": "schusterreimar@example.com",
+    "address": "Ole-Zirme-Gasse 63/31, 58527 Senftenberg",
+    "type": "Premium",
+    "member_since": "2022-02-17",
+    "total_revenue": 350.28,
+    "cart": [
+      {
+        "product_id": "P028",
+        "quantity": 3,
+        "net_price": 50.94,
+        "gross_price": 54.51,
+        "date_added": "2024-08-05",
+        "timestamp": 1722816000
+      },
+      {
+        "product_id": "P025",
+        "quantity": 3,
+        "net_price": 87.09,
+        "gross_price": 93.18,
+        "date_added": "2025-07-23",
+        "timestamp": 1753228800
+      },
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "net_price": 40.51,
+        "gross_price": 43.35,
+        "date_added": "2025-04-08",
+        "timestamp": 1744070400
+      },
+      {
+        "product_id": "P015",
+        "quantity": 3,
+        "net_price": 94.86,
+        "gross_price": 101.49,
+        "date_added": "2024-12-10",
+        "timestamp": 1733788800
+      },
+      {
+        "product_id": "P014",
+        "quantity": 3,
+        "net_price": 53.97,
+        "gross_price": 57.75,
+        "date_added": "2026-02-16",
+        "timestamp": 1771200000
+      }
+    ]
+  },
+  {
+    "customer_id": "C028",
+    "name": "Anastasios Zorbach B.A.",
+    "account": "jopichsybille@example.com",
+    "address": "Herrmanngasse 6450, 15667 Höxter",
+    "type": "Premium",
+    "member_since": "2026-02-02",
+    "total_revenue": 194.9,
+    "cart": [
+      {
+        "product_id": "P013",
+        "quantity": 3,
+        "net_price": 56.73,
+        "gross_price": 60.69,
+        "date_added": "2024-06-28",
+        "timestamp": 1719532800
+      },
+      {
+        "product_id": "P008",
+        "quantity": 1,
+        "net_price": 18.83,
+        "gross_price": 20.15,
+        "date_added": "2025-08-27",
+        "timestamp": 1756252800
+      },
+      {
+        "product_id": "P005",
+        "quantity": 1,
+        "net_price": 46.95,
+        "gross_price": 50.24,
+        "date_added": "2026-02-09",
+        "timestamp": 1770595200
+      },
+      {
+        "product_id": "P021",
+        "quantity": 2,
+        "net_price": 59.64,
+        "gross_price": 63.82,
+        "date_added": "2024-04-18",
+        "timestamp": 1713398400
+      }
+    ]
+  },
+  {
+    "customer_id": "C029",
+    "name": "Ricarda Carsten",
+    "account": "bbudig@example.net",
+    "address": "Jungfergasse 55, 79627 Mellrichstadt",
+    "type": "Basic",
+    "member_since": "2021-06-07",
+    "total_revenue": 159.35,
+    "cart": [
+      {
+        "product_id": "P026",
+        "quantity": 3,
+        "net_price": 89.4,
+        "gross_price": 95.67,
+        "date_added": "2025-03-19",
+        "timestamp": 1742342400
+      },
+      {
+        "product_id": "P023",
+        "quantity": 2,
+        "net_price": 59.52,
+        "gross_price": 63.68,
+        "date_added": "2025-03-20",
+        "timestamp": 1742428800
+      }
+    ]
+  },
+  {
+    "customer_id": "C030",
+    "name": "Arne Steckel",
+    "account": "gknappe@example.net",
+    "address": "Friedhold-Schlosser-Allee 20-42, 56909 Sömmerda",
+    "type": "Basic",
+    "member_since": "2023-06-21",
+    "total_revenue": 356.95,
+    "cart": [
+      {
+        "product_id": "P008",
+        "quantity": 1,
+        "net_price": 18.83,
+        "gross_price": 20.15,
+        "date_added": "2025-12-17",
+        "timestamp": 1765929600
+      },
+      {
+        "product_id": "P030",
+        "quantity": 2,
+        "net_price": 52.12,
+        "gross_price": 55.76,
+        "date_added": "2024-12-04",
+        "timestamp": 1733270400
+      },
+      {
+        "product_id": "P028",
+        "quantity": 3,
+        "net_price": 50.94,
+        "gross_price": 54.51,
+        "date_added": "2026-03-21",
+        "timestamp": 1774051200
+      },
+      {
+        "product_id": "P004",
+        "quantity": 3,
+        "net_price": 116.85,
+        "gross_price": 125.04,
+        "date_added": "2024-10-08",
+        "timestamp": 1728345600
+      },
+      {
+        "product_id": "P015",
+        "quantity": 3,
+        "net_price": 94.86,
+        "gross_price": 101.49,
+        "date_added": "2026-03-08",
+        "timestamp": 1772928000
+      }
+    ]
+  },
+  {
+    "customer_id": "C031",
+    "name": "Heidemarie Johann",
+    "account": "jakob10@example.net",
+    "address": "Pohlstraße 54, 39473 Demmin",
+    "type": "Premium",
+    "member_since": "2025-06-26",
+    "total_revenue": 284.17,
+    "cart": [
+      {
+        "product_id": "P020",
+        "quantity": 3,
+        "net_price": 94.59,
+        "gross_price": 101.22,
+        "date_added": "2024-12-18",
+        "timestamp": 1734480000
+      },
+      {
+        "product_id": "P027",
+        "quantity": 2,
+        "net_price": 82.34,
+        "gross_price": 88.1,
+        "date_added": "2025-02-09",
+        "timestamp": 1739059200
+      },
+      {
+        "product_id": "P024",
+        "quantity": 3,
+        "net_price": 50.28,
+        "gross_price": 53.79,
+        "date_added": "2024-05-17",
+        "timestamp": 1715904000
+      },
+      {
+        "product_id": "P029",
+        "quantity": 2,
+        "net_price": 38.38,
+        "gross_price": 41.06,
+        "date_added": "2024-06-30",
+        "timestamp": 1719705600
+      }
+    ]
+  },
+  {
+    "customer_id": "C032",
+    "name": "Marie Kensy",
+    "account": "rognerbabett@example.com",
+    "address": "Ingetraud-Tröst-Allee 458, 32370 Rastatt",
+    "type": "Basic",
+    "member_since": "2024-01-30",
+    "total_revenue": 448.49,
+    "cart": [
+      {
+        "product_id": "P028",
+        "quantity": 3,
+        "net_price": 50.94,
+        "gross_price": 54.51,
+        "date_added": "2025-02-15",
+        "timestamp": 1739577600
+      },
+      {
+        "product_id": "P016",
+        "quantity": 2,
+        "net_price": 67.74,
+        "gross_price": 72.48,
+        "date_added": "2026-01-07",
+        "timestamp": 1767744000
+      },
+      {
+        "product_id": "P015",
+        "quantity": 3,
+        "net_price": 94.86,
+        "gross_price": 101.49,
+        "date_added": "2025-02-10",
+        "timestamp": 1739145600
+      },
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "net_price": 99.7,
+        "gross_price": 106.68,
+        "date_added": "2024-05-25",
+        "timestamp": 1716595200
+      },
+      {
+        "product_id": "P025",
+        "quantity": 3,
+        "net_price": 87.09,
+        "gross_price": 93.18,
+        "date_added": "2025-08-02",
+        "timestamp": 1754092800
+      },
+      {
+        "product_id": "P008",
+        "quantity": 1,
+        "net_price": 18.83,
+        "gross_price": 20.15,
+        "date_added": "2025-11-30",
+        "timestamp": 1764460800
+      }
+    ]
+  },
+  {
+    "customer_id": "C033",
+    "name": "Gernot Kruschwitz",
+    "account": "aputz@example.com",
+    "address": "Wiltrud-Junck-Allee 87, 28922 Nürtingen",
+    "type": "Premium",
+    "member_since": "2025-10-09",
+    "total_revenue": 262.89,
+    "cart": [
+      {
+        "product_id": "P003",
+        "quantity": 2,
+        "net_price": 81.02,
+        "gross_price": 86.7,
+        "date_added": "2025-02-26",
+        "timestamp": 1740528000
+      },
+      {
+        "product_id": "P023",
+        "quantity": 2,
+        "net_price": 59.52,
+        "gross_price": 63.68,
+        "date_added": "2026-03-10",
+        "timestamp": 1773100800
+      },
+      {
+        "product_id": "P010",
+        "quantity": 2,
+        "net_price": 48.66,
+        "gross_price": 52.06,
+        "date_added": "2024-06-24",
+        "timestamp": 1719187200
+      },
+      {
+        "product_id": "P008",
+        "quantity": 3,
+        "net_price": 56.49,
+        "gross_price": 60.45,
+        "date_added": "2025-12-28",
+        "timestamp": 1766880000
+      }
+    ]
+  },
+  {
+    "customer_id": "C034",
+    "name": "Gerfried Gehringer-Fritsch",
+    "account": "sylvia35@example.net",
+    "address": "Jan-Gunpf-Allee 3/5, 82992 Steinfurt",
+    "type": "Basic",
+    "member_since": "2024-05-05",
+    "total_revenue": 160.93,
+    "cart": [
+      {
+        "product_id": "P005",
+        "quantity": 2,
+        "net_price": 93.9,
+        "gross_price": 100.48,
+        "date_added": "2024-05-01",
+        "timestamp": 1714521600
+      },
+      {
+        "product_id": "P008",
+        "quantity": 3,
+        "net_price": 56.49,
+        "gross_price": 60.45,
+        "date_added": "2024-06-20",
+        "timestamp": 1718841600
+      }
+    ]
+  },
+  {
+    "customer_id": "C035",
+    "name": "Margarete Häring",
+    "account": "oschoenland@example.org",
+    "address": "Segebahnring 53-86, 02767 Forchheim",
+    "type": "Basic",
+    "member_since": "2022-12-03",
+    "total_revenue": 365.22,
+    "cart": [
+      {
+        "product_id": "P007",
+        "quantity": 2,
+        "net_price": 70.82,
+        "gross_price": 75.78,
+        "date_added": "2026-01-10",
+        "timestamp": 1768003200
+      },
+      {
+        "product_id": "P003",
+        "quantity": 2,
+        "net_price": 81.02,
+        "gross_price": 86.7,
+        "date_added": "2024-11-23",
+        "timestamp": 1732320000
+      },
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "net_price": 17.99,
+        "gross_price": 19.25,
+        "date_added": "2026-01-26",
+        "timestamp": 1769385600
+      },
+      {
+        "product_id": "P028",
+        "quantity": 1,
+        "net_price": 16.98,
+        "gross_price": 18.17,
+        "date_added": "2024-04-21",
+        "timestamp": 1713657600
+      },
+      {
+        "product_id": "P011",
+        "quantity": 2,
+        "net_price": 83.32,
+        "gross_price": 89.16,
+        "date_added": "2025-12-13",
+        "timestamp": 1765584000
+      },
+      {
+        "product_id": "P018",
+        "quantity": 2,
+        "net_price": 71.18,
+        "gross_price": 76.16,
+        "date_added": "2024-05-20",
+        "timestamp": 1716163200
+      }
+    ]
+  },
+  {
+    "customer_id": "C036",
+    "name": "Birgitta Wesack-Koch II",
+    "account": "junckenimmo@example.com",
+    "address": "Mendeplatz 510, 96325 Erkelenz",
+    "type": "Basic",
+    "member_since": "2025-01-13",
+    "total_revenue": 355.46,
+    "cart": [
+      {
+        "product_id": "P013",
+        "quantity": 2,
+        "net_price": 37.82,
+        "gross_price": 40.46,
+        "date_added": "2024-07-05",
+        "timestamp": 1720137600
+      },
+      {
+        "product_id": "P016",
+        "quantity": 2,
+        "net_price": 67.74,
+        "gross_price": 72.48,
+        "date_added": "2025-12-11",
+        "timestamp": 1765411200
+      },
+      {
+        "product_id": "P001",
+        "quantity": 3,
+        "net_price": 69.42,
+        "gross_price": 74.28,
+        "date_added": "2024-11-10",
+        "timestamp": 1731196800
+      },
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "net_price": 84.24,
+        "gross_price": 90.15,
+        "date_added": "2026-03-14",
+        "timestamp": 1773446400
+      },
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "net_price": 72.99,
+        "gross_price": 78.09,
+        "date_added": "2024-11-29",
+        "timestamp": 1732838400
+      }
+    ]
+  },
+  {
+    "customer_id": "C037",
+    "name": "Baptist Kreusel",
+    "account": "nhendriks@example.net",
+    "address": "Bernard-Holzapfel-Straße 14-28, 24565 Lobenstein",
+    "type": "Basic",
+    "member_since": "2021-06-23",
+    "total_revenue": 274.05,
+    "cart": [
+      {
+        "product_id": "P008",
+        "quantity": 1,
+        "net_price": 18.83,
+        "gross_price": 20.15,
+        "date_added": "2025-03-21",
+        "timestamp": 1742515200
+      },
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "net_price": 99.7,
+        "gross_price": 106.68,
+        "date_added": "2025-04-02",
+        "timestamp": 1743552000
+      },
+      {
+        "product_id": "P014",
+        "quantity": 2,
+        "net_price": 35.98,
+        "gross_price": 38.5,
+        "date_added": "2025-03-21",
+        "timestamp": 1742515200
+      },
+      {
+        "product_id": "P016",
+        "quantity": 3,
+        "net_price": 101.61,
+        "gross_price": 108.72,
+        "date_added": "2024-11-02",
+        "timestamp": 1730505600
+      }
+    ]
+  },
+  {
+    "customer_id": "C038",
+    "name": "Carlo Dietz",
+    "account": "ykoester@example.com",
+    "address": "Hans-Uwe-Schleich-Weg 9-1, 02578 Dresden",
+    "type": "Premium",
+    "member_since": "2024-04-02",
+    "total_revenue": 505.57,
+    "cart": [
+      {
+        "product_id": "P006",
+        "quantity": 1,
+        "net_price": 24.26,
+        "gross_price": 25.96,
+        "date_added": "2025-05-06",
+        "timestamp": 1746489600
+      },
+      {
+        "product_id": "P027",
+        "quantity": 2,
+        "net_price": 82.34,
+        "gross_price": 88.1,
+        "date_added": "2024-12-12",
+        "timestamp": 1733961600
+      },
+      {
+        "product_id": "P015",
+        "quantity": 3,
+        "net_price": 94.86,
+        "gross_price": 101.49,
+        "date_added": "2024-10-18",
+        "timestamp": 1729209600
+      },
+      {
+        "product_id": "P005",
+        "quantity": 3,
+        "net_price": 140.85,
+        "gross_price": 150.72,
+        "date_added": "2024-12-29",
+        "timestamp": 1735430400
+      },
+      {
+        "product_id": "P020",
+        "quantity": 3,
+        "net_price": 94.59,
+        "gross_price": 101.22,
+        "date_added": "2025-02-14",
+        "timestamp": 1739491200
+      },
+      {
+        "product_id": "P018",
+        "quantity": 1,
+        "net_price": 35.59,
+        "gross_price": 38.08,
+        "date_added": "2025-04-27",
+        "timestamp": 1745712000
+      }
+    ]
+  },
+  {
+    "customer_id": "C039",
+    "name": "Liliana Kallert",
+    "account": "ktrommler@example.com",
+    "address": "Paul-Kabus-Allee 56, 97499 Werdau",
+    "type": "Basic",
+    "member_since": "2021-06-23",
+    "total_revenue": 319.75,
+    "cart": [
+      {
+        "product_id": "P014",
+        "quantity": 2,
+        "net_price": 35.98,
+        "gross_price": 38.5,
+        "date_added": "2025-04-02",
+        "timestamp": 1743552000
+      },
+      {
+        "product_id": "P005",
+        "quantity": 2,
+        "net_price": 93.9,
+        "gross_price": 100.48,
+        "date_added": "2024-11-16",
+        "timestamp": 1731715200
+      },
+      {
+        "product_id": "P028",
+        "quantity": 2,
+        "net_price": 33.96,
+        "gross_price": 36.34,
+        "date_added": "2025-06-13",
+        "timestamp": 1749772800
+      },
+      {
+        "product_id": "P015",
+        "quantity": 1,
+        "net_price": 31.62,
+        "gross_price": 33.83,
+        "date_added": "2024-07-18",
+        "timestamp": 1721260800
+      },
+      {
+        "product_id": "P006",
+        "quantity": 2,
+        "net_price": 48.52,
+        "gross_price": 51.92,
+        "date_added": "2026-03-16",
+        "timestamp": 1773619200
+      },
+      {
+        "product_id": "P002",
+        "quantity": 2,
+        "net_price": 54.84,
+        "gross_price": 58.68,
+        "date_added": "2025-09-13",
+        "timestamp": 1757721600
+      }
+    ]
+  },
+  {
+    "customer_id": "C040",
+    "name": "Caren Stiffel-Henk",
+    "account": "ruppersbergertrudi@example.net",
+    "address": "Alfredo-Mans-Ring 3-7, 68970 Paderborn",
+    "type": "Premium",
+    "member_since": "2022-04-04",
+    "total_revenue": 245.09,
+    "cart": [
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "net_price": 99.7,
+        "gross_price": 106.68,
+        "date_added": "2025-03-08",
+        "timestamp": 1741392000
+      },
+      {
+        "product_id": "P025",
+        "quantity": 1,
+        "net_price": 29.03,
+        "gross_price": 31.06,
+        "date_added": "2025-04-09",
+        "timestamp": 1744156800
+      },
+      {
+        "product_id": "P027",
+        "quantity": 2,
+        "net_price": 82.34,
+        "gross_price": 88.1,
+        "date_added": "2025-08-31",
+        "timestamp": 1756598400
+      },
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "net_price": 17.99,
+        "gross_price": 19.25,
+        "date_added": "2025-10-09",
+        "timestamp": 1759968000
+      }
+    ]
+  },
+  {
+    "customer_id": "C041",
+    "name": "Waltraut Gerlach",
+    "account": "vreichmann@example.net",
+    "address": "Schmidtstraße 5348, 44375 Iserlohn",
+    "type": "Basic",
+    "member_since": "2024-01-09",
+    "total_revenue": 135.71,
+    "cart": [
+      {
+        "product_id": "P008",
+        "quantity": 3,
+        "net_price": 56.49,
+        "gross_price": 60.45,
+        "date_added": "2024-11-14",
+        "timestamp": 1731542400
+      },
+      {
+        "product_id": "P021",
+        "quantity": 1,
+        "net_price": 29.82,
+        "gross_price": 31.91,
+        "date_added": "2025-07-19",
+        "timestamp": 1752883200
+      },
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "net_price": 40.51,
+        "gross_price": 43.35,
+        "date_added": "2025-04-10",
+        "timestamp": 1744243200
+      }
+    ]
+  },
+  {
+    "customer_id": "C042",
+    "name": "Betina Ruppersberger",
+    "account": "wkroker@example.org",
+    "address": "Kenneth-Trüb-Gasse 87/44, 84842 Schwandorf",
+    "type": "Basic",
+    "member_since": "2024-12-03",
+    "total_revenue": 156.91,
+    "cart": [
+      {
+        "product_id": "P027",
+        "quantity": 3,
+        "net_price": 123.51,
+        "gross_price": 132.15,
+        "date_added": "2026-02-03",
+        "timestamp": 1770076800
+      },
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "net_price": 23.14,
+        "gross_price": 24.76,
+        "date_added": "2025-08-31",
+        "timestamp": 1756598400
+      }
+    ]
+  },
+  {
+    "customer_id": "C043",
+    "name": "Univ.Prof. Eric Birnbaum B.Sc.",
+    "account": "tkabus@example.com",
+    "address": "Adem-Rogner-Platz 8-8, 45401 Pfaffenhofen an der Ilm",
+    "type": "Basic",
+    "member_since": "2024-11-29",
+    "total_revenue": 129.6,
+    "cart": [
+      {
+        "product_id": "P016",
+        "quantity": 1,
+        "net_price": 33.87,
+        "gross_price": 36.24,
+        "date_added": "2024-09-12",
+        "timestamp": 1726099200
+      },
+      {
+        "product_id": "P022",
+        "quantity": 3,
+        "net_price": 87.24,
+        "gross_price": 93.36,
+        "date_added": "2024-04-28",
+        "timestamp": 1714262400
+      }
+    ]
+  },
+  {
+    "customer_id": "C044",
+    "name": "Herr Sergio Kruschwitz",
+    "account": "vgotthard@example.com",
+    "address": "Kornelius-Rosenow-Weg 55, 88728 Guben",
+    "type": "Basic",
+    "member_since": "2022-03-09",
+    "total_revenue": 375.19,
+    "cart": [
+      {
+        "product_id": "P023",
+        "quantity": 1,
+        "net_price": 29.76,
+        "gross_price": 31.84,
+        "date_added": "2025-12-03",
+        "timestamp": 1764720000
+      },
+      {
+        "product_id": "P009",
+        "quantity": 3,
+        "net_price": 149.55,
+        "gross_price": 160.02,
+        "date_added": "2024-04-18",
+        "timestamp": 1713398400
+      },
+      {
+        "product_id": "P025",
+        "quantity": 3,
+        "net_price": 87.09,
+        "gross_price": 93.18,
+        "date_added": "2026-01-24",
+        "timestamp": 1769212800
+      },
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "net_price": 84.24,
+        "gross_price": 90.15,
+        "date_added": "2025-01-21",
+        "timestamp": 1737417600
+      }
+    ]
+  },
+  {
+    "customer_id": "C045",
+    "name": "Marga Hertrampf B.A.",
+    "account": "waltermichel@example.com",
+    "address": "Elenore-Schwital-Straße 9-6, 61227 Grafenau",
+    "type": "Basic",
+    "member_since": "2021-04-03",
+    "total_revenue": 119.77,
+    "cart": [
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "net_price": 72.99,
+        "gross_price": 78.09,
+        "date_added": "2024-06-12",
+        "timestamp": 1718150400
+      },
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "net_price": 38.95,
+        "gross_price": 41.68,
+        "date_added": "2024-07-18",
+        "timestamp": 1721260800
+      }
+    ]
+  },
+  {
+    "customer_id": "C046",
+    "name": "Francesco Söding",
+    "account": "helmtrud30@example.net",
+    "address": "Jäntschplatz 9-5, 45933 Neu-Ulm",
+    "type": "Premium",
+    "member_since": "2021-12-26",
+    "total_revenue": 308.86,
+    "cart": [
+      {
+        "product_id": "P022",
+        "quantity": 1,
+        "net_price": 29.08,
+        "gross_price": 31.12,
+        "date_added": "2024-12-27",
+        "timestamp": 1735257600
+      },
+      {
+        "product_id": "P030",
+        "quantity": 3,
+        "net_price": 78.18,
+        "gross_price": 83.64,
+        "date_added": "2025-02-11",
+        "timestamp": 1739232000
+      },
+      {
+        "product_id": "P013",
+        "quantity": 3,
+        "net_price": 56.73,
+        "gross_price": 60.69,
+        "date_added": "2024-10-03",
+        "timestamp": 1727913600
+      },
+      {
+        "product_id": "P023",
+        "quantity": 3,
+        "net_price": 89.28,
+        "gross_price": 95.52,
+        "date_added": "2024-11-17",
+        "timestamp": 1731801600
+      },
+      {
+        "product_id": "P007",
+        "quantity": 1,
+        "net_price": 35.41,
+        "gross_price": 37.89,
+        "date_added": "2025-05-21",
+        "timestamp": 1747785600
+      }
+    ]
+  },
+  {
+    "customer_id": "C047",
+    "name": "Ralf Hentschel B.Sc.",
+    "account": "traedel@example.com",
+    "address": "Burkhard-Rogge-Weg 3982, 87139 Bremen",
+    "type": "Basic",
+    "member_since": "2025-09-18",
+    "total_revenue": 441.43,
+    "cart": [
+      {
+        "product_id": "P025",
+        "quantity": 3,
+        "net_price": 87.09,
+        "gross_price": 93.18,
+        "date_added": "2025-09-19",
+        "timestamp": 1758240000
+      },
+      {
+        "product_id": "P010",
+        "quantity": 1,
+        "net_price": 24.33,
+        "gross_price": 26.03,
+        "date_added": "2025-06-07",
+        "timestamp": 1749254400
+      },
+      {
+        "product_id": "P028",
+        "quantity": 2,
+        "net_price": 33.96,
+        "gross_price": 36.34,
+        "date_added": "2025-01-19",
+        "timestamp": 1737244800
+      },
+      {
+        "product_id": "P022",
+        "quantity": 3,
+        "net_price": 87.24,
+        "gross_price": 93.36,
+        "date_added": "2025-04-27",
+        "timestamp": 1745712000
+      },
+      {
+        "product_id": "P020",
+        "quantity": 2,
+        "net_price": 63.06,
+        "gross_price": 67.48,
+        "date_added": "2025-03-01",
+        "timestamp": 1740787200
+      },
+      {
+        "product_id": "P004",
+        "quantity": 3,
+        "net_price": 116.85,
+        "gross_price": 125.04,
+        "date_added": "2025-04-18",
+        "timestamp": 1744934400
+      }
+    ]
+  },
+  {
+    "customer_id": "C048",
+    "name": "Henrik Eigenwillig",
+    "account": "kmeyer@example.org",
+    "address": "Ullrichgasse 5-1, 91065 Potsdam",
+    "type": "Premium",
+    "member_since": "2026-03-11",
+    "total_revenue": 106.29,
+    "cart": [
+      {
+        "product_id": "P017",
+        "quantity": 3,
+        "net_price": 99.33,
+        "gross_price": 106.29,
+        "date_added": "2025-02-10",
+        "timestamp": 1739145600
+      }
+    ]
+  },
+  {
+    "customer_id": "C049",
+    "name": "Volker Mude",
+    "account": "hoerlesaban@example.org",
+    "address": "Kösterstraße 26-96, 51286 Wesel",
+    "type": "Premium",
+    "member_since": "2026-02-11",
+    "total_revenue": 36.34,
+    "cart": [
+      {
+        "product_id": "P028",
+        "quantity": 2,
+        "net_price": 33.96,
+        "gross_price": 36.34,
+        "date_added": "2026-02-03",
+        "timestamp": 1770076800
+      }
+    ]
+  },
+  {
+    "customer_id": "C050",
+    "name": "George Mitschke",
+    "account": "yreichmann@example.org",
+    "address": "Kensyplatz 4/2, 69033 Burgdorf",
+    "type": "Premium",
+    "member_since": "2024-03-10",
+    "total_revenue": 38.5,
+    "cart": [
+      {
+        "product_id": "P014",
+        "quantity": 2,
+        "net_price": 35.98,
+        "gross_price": 38.5,
+        "date_added": "2025-11-22",
+        "timestamp": 1763769600
+      }
+    ]
+  }
+]
